@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>gradientخلفيات</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=cairo:wght@400;700;900&display=swap" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.main.js"></script>
+    </head>
+
+    <header>
+        <div class="top-bar">
+            <h1>gradient</h1>
+            ><button id="theme-toggle" title="تغيير الوضع">🌙</button>
+        </div>
+        <p class="sub">خلفيات الوان %100 بدون نت</p>
+        <input type="text" id="search" placeholder="ابحث بلون: ازرق،وردي">
+        <button id="rando-btn">🎲لون عشوائي</button>
+    </header>
+    <main class="grid" id="wallpaper-grid"></main>
+    <footer>
+        <p>جمالي التحميل:<span id="download-count">0</span></p>
+
+    </footer>
+    <div id="code-modal" class="modal-hidden">
+        <div class="modal-content">
+            <span id="close-modal">&times</span>
+            <h3>انسخ الكود</h3>
+            <pre><code id="css-code"></code></pre>
+            <button id="copy-btn">انسخ الكود</button>
+
+        </div>
+    </div> 
+    <script src="script.js"></script>
+</html>
